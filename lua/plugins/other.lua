@@ -15,4 +15,15 @@ return {
 			})
 		end,
 	},
+
+	-- color the start of TODO comments as well
+	{
+		"folke/todo-comments.nvim",
+		opts = {
+			highlight = {
+				pattern = [[.*<(KEYWORDS)\s*:]],
+				before = "fg",
+			},
+		},
+	},
 }
