@@ -16,13 +16,14 @@ return {
 		end,
 	},
 
-	-- color the start of TODO comments as well
+	-- Only color the keyword (e.g. NOTE) and not the colon in todo comments
 	{
 		"folke/todo-comments.nvim",
 		opts = {
 			highlight = {
-				pattern = [[.*<(KEYWORDS)\s*:]],
-				before = "fg",
+				before = "",
+				keyword = "fg",
+				after = "fg",
 			},
 		},
 	},
