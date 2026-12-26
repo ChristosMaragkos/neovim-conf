@@ -18,7 +18,7 @@ return {
 				bg5 = { "#414D4A", "NONE" },
 			}
 
-			-- makefile variable decls being white bothered by a lot
+			-- makefile variable decls being white bothered me a lot
 			vim.api.nvim_create_autocmd("ColorScheme", {
 				pattern = "everforest",
 				callback = function()
