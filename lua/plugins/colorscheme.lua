@@ -23,6 +23,7 @@ return {
 				pattern = "everforest",
 				callback = function()
 					vim.api.nvim_set_hl(0, "@string.special.symbol.make", { link = "Aqua" })
+					vim.api.nvim_set_hl(0, "@function.builtin.make", { link = "Red" })
 				end,
 			})
 
