@@ -20,6 +20,12 @@ return {
 	{
 		"folke/todo-comments.nvim",
 		opts = {
+			keywords = {
+				WIP = { icon = "󰔟", color = "wip" },
+			},
+			colors = {
+				wip = { "#F59E0B", "WarningMsg" },
+			},
 			highlight = {
 				before = "",
 				keyword = "fg",
